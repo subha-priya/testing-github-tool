@@ -1,0 +1,111 @@
+{
+  "kept": {
+    ".java (code)": 2,
+    ".py (code)": 6,
+    ".go (code)": 4
+  },
+  "skipped": {
+    ".pdf: file type not used": 2,
+    ".md: file type not used": 1,
+    ".csv: file type not used": 14,
+    "test file": 3,
+    ".xlsx: file type not used": 5,
+    ".txt: file type not used": 3
+  },
+  "skipped_dirs": {
+    "[example folder] demo": 1,
+    "[test folder] test": 1
+  },
+  "kb_by_ext_kept": {
+    ".java": 0.9,
+    ".py": 0.5,
+    ".go": 0.5
+  },
+  "kb_by_ext_skipped": {
+    ".pdf": 211.6,
+    ".md": 0.0,
+    ".csv": 131.6,
+    ".xlsx": 5.2,
+    ".txt": 0.0
+  },
+  "source_roots": [
+    "(whole repository)"
+  ],
+  "total_kept": 12,
+  "rules_applied": [
+    {
+      "rule": "R01 source roots",
+      "active": true,
+      "setting": "auto",
+      "condition": "auto = only src, source, lib, app, pkg, internal, cmd, include at the repo root, and only if they hold 60% or more of the code files; otherwise the whole repo",
+      "result": [
+        "(whole repository)"
+      ]
+    },
+    {
+      "rule": "R04 test folder",
+      "hits": 1
+    },
+    {
+      "rule": "R05 example, sample, demo or benchmark folder",
+      "hits": 1
+    },
+    {
+      "rule": "R06 test file",
+      "hits": 3
+    },
+    {
+      "rule": "R12 file type that is not program code, html or css",
+      "hits": 25
+    },
+    {
+      "rule": "note",
+      "text": "Full list of rules and conditions: SKIP_RULES.md in the kit"
+    }
+  ],
+  "light_source": {
+    "light_nodes": 22,
+    "style_nodes": 0,
+    "token_nodes": 0,
+    "resource_nodes": 0,
+    "ref_edges": 0,
+    "skipped_files": 0,
+    "inherited_classes": 0,
+    "keywords_removed": 48
+  },
+  "tier_counts": {
+    "code": 22
+  },
+  "stopwords": {
+    "before": 11,
+    "after": 2,
+    "removed_by_rule": {
+      "redundant": 1,
+      "generic": 2,
+      "numbered": 4,
+      "language_word": 2,
+      "css_property": 0
+    }
+  },
+  "truncated_nodes": 0,
+  "size_tier_used": 0,
+  "output_sizes_mb": {
+    "nodes.json": 0.0,
+    "edges.json": 0.0
+  },
+  "run_limits": {
+    "version": "crm-ext-1",
+    "timings_seconds": {
+      "download": 0.4,
+      "unzip": 0.0,
+      "parse": 0.0,
+      "metadata": 0.0,
+      "light_source": 0.0,
+      "keyword_pruning": 0.0,
+      "pipeline": 0.0
+    },
+    "skipped_for_time": [],
+    "max_seconds": 600,
+    "max_download_seconds": 600
+  }
+}

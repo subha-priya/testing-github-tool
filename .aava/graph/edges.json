@@ -1,0 +1,93 @@
+[
+  {
+    "source": "file:AddNumbers.java",
+    "target": "class:AddNumbers.java:AddNumbers",
+    "type": "CONTAINS",
+    "file_path": "AddNumbers.java",
+    "line": 2,
+    "extra": {}
+  },
+  {
+    "source": "class:AddNumbers.java:AddNumbers",
+    "target": "function:AddNumbers.java:AddNumbers.main",
+    "type": "CONTAINS",
+    "file_path": "AddNumbers.java",
+    "line": 3,
+    "extra": {}
+  },
+  {
+    "source": "file:auto_scripts/AddNumbers.java",
+    "target": "class:auto_scripts/AddNumbers.java:AddNumbers",
+    "type": "CONTAINS",
+    "file_path": "auto_scripts/AddNumbers.java",
+    "line": 1,
+    "extra": {}
+  },
+  {
+    "source": "class:auto_scripts/AddNumbers.java:AddNumbers",
+    "target": "function:auto_scripts/AddNumbers.java:AddNumbers.add",
+    "type": "CONTAINS",
+    "file_path": "auto_scripts/AddNumbers.java",
+    "line": 2,
+    "extra": {}
+  },
+  {
+    "source": "class:auto_scripts/AddNumbers.java:AddNumbers",
+    "target": "function:auto_scripts/AddNumbers.java:AddNumbers.reverseString",
+    "type": "CONTAINS",
+    "file_path": "auto_scripts/AddNumbers.java",
+    "line": 7,
+    "extra": {}
+  },
+  {
+    "source": "file:auto_scripts/add_numbers.go",
+    "target": "function:auto_scripts/add_numbers.go:main",
+    "type": "CONTAINS",
+    "file_path": "auto_scripts/add_numbers.go",
+    "line": 5,
+    "extra": {}
+  },
+  {
+    "source": "file:auto_scripts/hello.go",
+    "target": "function:auto_scripts/hello.go:main",
+    "type": "CONTAINS",
+    "file_path": "auto_scripts/hello.go",
+    "line": 5,
+    "extra": {}
+  },
+  {
+    "source": "file:auto_scripts/palindrome_checker.py",
+    "target": "function:auto_scripts/palindrome_checker.py:is_palindrome",
+    "type": "CONTAINS",
+    "file_path": "auto_scripts/palindrome_checker.py",
+    "line": 1,
+    "extra": {}
+  },
+  {
+    "source": "file:auto_scripts/print_n_natural_numbers.go",
+    "target": "function:auto_scripts/print_n_natural_numbers.go:main",
+    "type": "CONTAINS",
+    "file_path": "auto_scripts/print_n_natural_numbers.go",
+    "line": 5,
+    "extra": {}
+  },
+  {
+    "source": "file:auto_scripts/swap.go",
+    "target": "function:auto_scripts/swap.go:main",
+    "type": "CONTAINS",
+    "file_path": "auto_scripts/swap.go",
+    "line": 5,
+    "extra": {}
+  },
+  {
+    "source": "file:auto_scripts/palindrome_checker.py",
+    "target": "function:auto_scripts/palindrome_checker.py:is_palindrome",
+    "type": "CALLS",
+    "file_path": "auto_scripts/palindrome_checker.py",
+    "line": 7,
+    "extra": {
+      "raw_ref": "is_palindrome",
+      "resolved": true
+    }
+  }
+]

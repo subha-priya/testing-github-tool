@@ -1,0 +1,53 @@
+{
+  "schema_version": 3,
+  "generator": "DependencyNodesEdgesgeneratortool",
+  "light_source_version": "1",
+  "tier_counts": {
+    "code": 22
+  },
+  "analysed_commit": "193b60bd97f999aae8a3702a8800dfa7a190d5d7",
+  "branch": "main",
+  "graph_folder": ".aava/graph",
+  "built_at": "2026-12-08T06:36:52Z",
+  "include_source_code": false,
+  "metadata_extracted": true,
+  "node_count": 22,
+  "edge_count": 11,
+  "node_fields": [
+    "code_snippet",
+    "commit_sha",
+    "defines",
+    "end_line",
+    "file_path",
+    "has_source",
+    "id",
+    "internals",
+    "keywords",
+    "kind",
+    "labels",
+    "language",
+    "name",
+    "qualified_name",
+    "read_from_repo",
+    "signature",
+    "source_hash",
+    "stable_key",
+    "start_line",
+    "summary"
+  ],
+  "extension": {
+    "version": "crm-ext-1",
+    "timings_seconds": {
+      "download": 0.4,
+      "unzip": 0.0,
+      "parse": 0.0,
+      "metadata": 0.0,
+      "light_source": 0.0,
+      "keyword_pruning": 0.0,
+      "pipeline": 0.0
+    },
+    "skipped_for_time": [],
+    "max_seconds": 600,
+    "max_download_seconds": 600
+  }
+}

@@ -1,0 +1,499 @@
+[
+  {
+    "id": "file:AddNumbers.java",
+    "kind": "File",
+    "name": "AddNumbers.java",
+    "qualified_name": "AddNumbers.java",
+    "file_path": "AddNumbers.java",
+    "language": "java",
+    "start_line": 1,
+    "end_line": 24,
+    "signature": null,
+    "defines": [
+      "AddNumbers"
+    ],
+    "source_hash": "9f56d76116",
+    "stable_key": "AddNumbers.java::AddNumbers.java",
+    "has_source": true,
+    "commit_sha": "193b60bd97f999aae8a3702a8800dfa7a190d5d7",
+    "summary": "Existing code in AddNumbers.java",
+    "read_from_repo": true
+  },
+  {
+    "id": "file:check.py",
+    "kind": "File",
+    "name": "check.py",
+    "qualified_name": "check.py",
+    "file_path": "check.py",
+    "language": "python",
+    "start_line": 1,
+    "end_line": 2,
+    "signature": null,
+    "keywords": [
+      "hello"
+    ],
+    "source_hash": "43d0290e3b",
+    "stable_key": "check.py::check.py",
+    "has_source": true,
+    "commit_sha": "193b60bd97f999aae8a3702a8800dfa7a190d5d7",
+    "code_snippet": "1| print(\"hello\")",
+    "read_from_repo": true
+  },
+  {
+    "id": "file:auto_scripts/AddNumbers.java",
+    "kind": "File",
+    "name": "AddNumbers.java",
+    "qualified_name": "auto_scripts/AddNumbers.java",
+    "file_path": "auto_scripts/AddNumbers.java",
+    "language": "java",
+    "start_line": 1,
+    "end_line": 10,
+    "signature": null,
+    "defines": [
+      "AddNumbers"
+    ],
+    "source_hash": "0a649a0734",
+    "stable_key": "auto_scripts/AddNumbers.java::auto_scripts/AddNumbers.java",
+    "has_source": true,
+    "commit_sha": "193b60bd97f999aae8a3702a8800dfa7a190d5d7",
+    "read_from_repo": true
+  },
+  {
+    "id": "file:auto_scripts/add_numbers.go",
+    "kind": "File",
+    "name": "add_numbers.go",
+    "qualified_name": "auto_scripts/add_numbers.go",
+    "file_path": "auto_scripts/add_numbers.go",
+    "language": "go",
+    "start_line": 1,
+    "end_line": 10,
+    "signature": null,
+    "defines": [
+      "main"
+    ],
+    "source_hash": "bd51fec551",
+    "stable_key": "auto_scripts/add_numbers.go::auto_scripts/add_numbers.go",
+    "has_source": true,
+    "commit_sha": "193b60bd97f999aae8a3702a8800dfa7a190d5d7",
+    "code_snippet": "1| package main\n...\n3| import \"fmt\"",
+    "read_from_repo": true
+  },
+  {
+    "id": "file:auto_scripts/example.py",
+    "kind": "File",
+    "name": "example.py",
+    "qualified_name": "auto_scripts/example.py",
+    "file_path": "auto_scripts/example.py",
+    "language": "python",
+    "start_line": 1,
+    "end_line": 1,
+    "signature": null,
+    "labels": [
+      "hello world"
+    ],
+    "source_hash": "6981ea5c9e",
+    "stable_key": "auto_scripts/example.py::auto_scripts/example.py",
+    "has_source": true,
+    "commit_sha": "193b60bd97f999aae8a3702a8800dfa7a190d5d7",
+    "code_snippet": "1| print('hello world')",
+    "read_from_repo": true
+  },
+  {
+    "id": "file:auto_scripts/hello.go",
+    "kind": "File",
+    "name": "hello.go",
+    "qualified_name": "auto_scripts/hello.go",
+    "file_path": "auto_scripts/hello.go",
+    "language": "go",
+    "start_line": 1,
+    "end_line": 7,
+    "signature": null,
+    "defines": [
+      "main"
+    ],
+    "source_hash": "7230cbb2e2",
+    "stable_key": "auto_scripts/hello.go::auto_scripts/hello.go",
+    "has_source": true,
+    "commit_sha": "193b60bd97f999aae8a3702a8800dfa7a190d5d7",
+    "code_snippet": "1| package main\n...\n3| import \"fmt\"",
+    "read_from_repo": true
+  },
+  {
+    "id": "file:auto_scripts/hello_world.py",
+    "kind": "File",
+    "name": "hello_world.py",
+    "qualified_name": "auto_scripts/hello_world.py",
+    "file_path": "auto_scripts/hello_world.py",
+    "language": "python",
+    "start_line": 1,
+    "end_line": 1,
+    "signature": null,
+    "labels": [
+      "Hello, World!"
+    ],
+    "source_hash": "22c713020b",
+    "stable_key": "auto_scripts/hello_world.py::auto_scripts/hello_world.py",
+    "has_source": true,
+    "commit_sha": "193b60bd97f999aae8a3702a8800dfa7a190d5d7",
+    "code_snippet": "1| print('Hello, World!')",
+    "read_from_repo": true
+  },
+  {
+    "id": "file:auto_scripts/palindrome_checker.py",
+    "kind": "File",
+    "name": "palindrome_checker.py",
+    "qualified_name": "auto_scripts/palindrome_checker.py",
+    "file_path": "auto_scripts/palindrome_checker.py",
+    "language": "python",
+    "start_line": 1,
+    "end_line": 11,
+    "signature": null,
+    "defines": [
+      "is_palindrome",
+      "user_input"
+    ],
+    "labels": [
+      "Enter a string:",
+      "Not a palindrome"
+    ],
+    "source_hash": "dbcdb844a3",
+    "stable_key": "auto_scripts/palindrome_checker.py::auto_scripts/palindrome_checker.py",
+    "has_source": true,
+    "commit_sha": "193b60bd97f999aae8a3702a8800dfa7a190d5d7",
+    "code_snippet": "5| if __name__ == '__main__':\n6| user_input = input('Enter a string: ')\n7| if is_palindrome(user_input):\n...\n9| else:\n10| print('Not a palindrome')",
+    "internals": {
+      "calls": [
+        "input",
+        "is_palindrome"
+      ]
+    },
+    "read_from_repo": true
+  },
+  {
+    "id": "file:auto_scripts/print_n_natural_numbers.go",
+    "kind": "File",
+    "name": "print_n_natural_numbers.go",
+    "qualified_name": "auto_scripts/print_n_natural_numbers.go",
+    "file_path": "auto_scripts/print_n_natural_numbers.go",
+    "language": "go",
+    "start_line": 1,
+    "end_line": 12,
+    "signature": null,
+    "defines": [
+      "main"
+    ],
+    "source_hash": "9e85c0deb2",
+    "stable_key": "auto_scripts/print_n_natural_numbers.go::auto_scripts/print_n_natural_numbers.go",
+    "has_source": true,
+    "commit_sha": "193b60bd97f999aae8a3702a8800dfa7a190d5d7",
+    "code_snippet": "1| package main\n2| import (\n3| \"fmt\"\n4| )",
+    "read_from_repo": true
+  },
+  {
+    "id": "file:auto_scripts/subtract.py",
+    "kind": "File",
+    "name": "subtract.py",
+    "qualified_name": "auto_scripts/subtract.py",
+    "file_path": "auto_scripts/subtract.py",
+    "language": "python",
+    "start_line": 1,
+    "end_line": 5,
+    "signature": null,
+    "defines": [
+      "num1",
+      "num2",
+      "result"
+    ],
+    "source_hash": "307de77ebf",
+    "stable_key": "auto_scripts/subtract.py::auto_scripts/subtract.py",
+    "has_source": true,
+    "commit_sha": "193b60bd97f999aae8a3702a8800dfa7a190d5d7",
+    "code_snippet": "2| num1 = 20\n3| num2 = 9\n4| result = num1 - num2\n5| print(f'Subtraction of {num1} and {num2} is {result}')",
+    "summary": "Program to subtract two numbers",
+    "read_from_repo": true
+  },
+  {
+    "id": "file:auto_scripts/swap.go",
+    "kind": "File",
+    "name": "swap.go",
+    "qualified_name": "auto_scripts/swap.go",
+    "file_path": "auto_scripts/swap.go",
+    "language": "go",
+    "start_line": 1,
+    "end_line": 14,
+    "signature": null,
+    "defines": [
+      "main"
+    ],
+    "source_hash": "b9b926da9f",
+    "stable_key": "auto_scripts/swap.go::auto_scripts/swap.go",
+    "has_source": true,
+    "commit_sha": "193b60bd97f999aae8a3702a8800dfa7a190d5d7",
+    "code_snippet": "1| package main\n...\n3| import \"fmt\"",
+    "read_from_repo": true
+  },
+  {
+    "id": "file:auto_scripts/swap_numbers.py",
+    "kind": "File",
+    "name": "swap_numbers.py",
+    "qualified_name": "auto_scripts/swap_numbers.py",
+    "file_path": "auto_scripts/swap_numbers.py",
+    "language": "python",
+    "start_line": 1,
+    "end_line": 12,
+    "signature": null,
+    "defines": [
+      "a",
+      "b"
+    ],
+    "source_hash": "348fd7699a",
+    "stable_key": "auto_scripts/swap_numbers.py::auto_scripts/swap_numbers.py",
+    "has_source": true,
+    "commit_sha": "193b60bd97f999aae8a3702a8800dfa7a190d5d7",
+    "code_snippet": "3| a = 99\n4| b = 44\n...\n6| print(f'Before swap: a = {a}, b = {b}')\n...\n9| a, b = b, a\n...\n11| print(f'After swap: a = {a}, b = {b}')",
+    "summary": "Program to swap two numbers",
+    "read_from_repo": true
+  },
+  {
+    "id": "class:AddNumbers.java:AddNumbers",
+    "kind": "Class",
+    "name": "AddNumbers",
+    "qualified_name": "AddNumbers",
+    "file_path": "AddNumbers.java",
+    "language": "java",
+    "start_line": 2,
+    "end_line": 23,
+    "signature": "public class AddNumbers",
+    "defines": [
+      "main"
+    ],
+    "source_hash": "5cb048f125",
+    "stable_key": "AddNumbers.java::AddNumbers",
+    "has_source": true,
+    "commit_sha": "193b60bd97f999aae8a3702a8800dfa7a190d5d7",
+    "code_snippet": "2| public class AddNumbers {\n...\n23| }",
+    "read_from_repo": true
+  },
+  {
+    "id": "function:AddNumbers.java:AddNumbers.main",
+    "kind": "Function",
+    "name": "main",
+    "qualified_name": "AddNumbers.main",
+    "file_path": "AddNumbers.java",
+    "language": "java",
+    "start_line": 3,
+    "end_line": 22,
+    "signature": "public static void main(String[] args)",
+    "labels": [
+      "is divisible by 3",
+      "is not divisible by 3"
+    ],
+    "source_hash": "2fd258298b",
+    "stable_key": "AddNumbers.java::AddNumbers.main",
+    "has_source": true,
+    "commit_sha": "193b60bd97f999aae8a3702a8800dfa7a190d5d7",
+    "code_snippet": "3| public static void main(String[] args) {\n4| int num1 = 9;\n5| int num2 = 12;\n6| int sum = num1 + num2;\n...\n9* Check if num1 is divisible by 3\n10| if (num1 % 3 == 0) {\n...\n12| } else {\n...\n16* Check if num2 is divisible by 3\n17| if (num2 % 3 == 0) {\n...\n19| } else {\n...\n21| }\n22| }",
+    "internals": {
+      "calls": [
+        "System.out.println"
+      ]
+    },
+    "read_from_repo": true
+  },
+  {
+    "id": "class:auto_scripts/AddNumbers.java:AddNumbers",
+    "kind": "Class",
+    "name": "AddNumbers",
+    "qualified_name": "AddNumbers",
+    "file_path": "auto_scripts/AddNumbers.java",
+    "language": "java",
+    "start_line": 1,
+    "end_line": 10,
+    "signature": "public class AddNumbers",
+    "defines": [
+      "add",
+      "reverseString"
+    ],
+    "source_hash": "0a649a0734",
+    "stable_key": "auto_scripts/AddNumbers.java::AddNumbers",
+    "has_source": true,
+    "commit_sha": "193b60bd97f999aae8a3702a8800dfa7a190d5d7",
+    "code_snippet": "1| public class AddNumbers {\n...\n10| }",
+    "read_from_repo": true
+  },
+  {
+    "id": "function:auto_scripts/AddNumbers.java:AddNumbers.add",
+    "kind": "Function",
+    "name": "add",
+    "qualified_name": "AddNumbers.add",
+    "file_path": "auto_scripts/AddNumbers.java",
+    "language": "java",
+    "start_line": 2,
+    "end_line": 4,
+    "signature": "public int add(int a, int b)",
+    "source_hash": "a38481420d",
+    "stable_key": "auto_scripts/AddNumbers.java::AddNumbers.add",
+    "has_source": true,
+    "commit_sha": "193b60bd97f999aae8a3702a8800dfa7a190d5d7",
+    "code_snippet": "2| public int add(int a, int b) {\n3| return a + b;\n4| }",
+    "read_from_repo": true
+  },
+  {
+    "id": "function:auto_scripts/AddNumbers.java:AddNumbers.reverseString",
+    "kind": "Function",
+    "name": "reverseString",
+    "qualified_name": "AddNumbers.reverseString",
+    "file_path": "auto_scripts/AddNumbers.java",
+    "language": "java",
+    "start_line": 7,
+    "end_line": 9,
+    "signature": "public String reverseString(String input)",
+    "source_hash": "8490cc80f8",
+    "stable_key": "auto_scripts/AddNumbers.java::AddNumbers.reverseString",
+    "has_source": true,
+    "commit_sha": "193b60bd97f999aae8a3702a8800dfa7a190d5d7",
+    "code_snippet": "7| public String reverseString(String input) {\n8| return new StringBuilder(input).reverse().toString();\n9| }",
+    "internals": {
+      "calls": [
+        "StringBuilder"
+      ]
+    },
+    "summary": "Method to reverse a string",
+    "read_from_repo": true
+  },
+  {
+    "id": "function:auto_scripts/add_numbers.go:main",
+    "kind": "Function",
+    "name": "main",
+    "qualified_name": "main",
+    "file_path": "auto_scripts/add_numbers.go",
+    "language": "go",
+    "start_line": 5,
+    "end_line": 10,
+    "signature": "func main()",
+    "source_hash": "efaa21783e",
+    "stable_key": "auto_scripts/add_numbers.go::main",
+    "has_source": true,
+    "commit_sha": "193b60bd97f999aae8a3702a8800dfa7a190d5d7",
+    "code_snippet": "5| func main() {\n6| a := 10\n7| b := 20\n8| sum := a + b\n9| fmt.Println(\"Sum:\", sum)\n10| }",
+    "internals": {
+      "calls": [
+        "fmt.Println"
+      ]
+    },
+    "read_from_repo": true
+  },
+  {
+    "id": "function:auto_scripts/hello.go:main",
+    "kind": "Function",
+    "name": "main",
+    "qualified_name": "main",
+    "file_path": "auto_scripts/hello.go",
+    "language": "go",
+    "start_line": 5,
+    "end_line": 7,
+    "signature": "func main()",
+    "labels": [
+      "Hello, World!"
+    ],
+    "source_hash": "72778fb4e8",
+    "stable_key": "auto_scripts/hello.go::main",
+    "has_source": true,
+    "commit_sha": "193b60bd97f999aae8a3702a8800dfa7a190d5d7",
+    "code_snippet": "5| func main() {\n6| fmt.Println(\"Hello, World!\")\n7| }",
+    "internals": {
+      "calls": [
+        "fmt.Println"
+      ]
+    },
+    "read_from_repo": true
+  },
+  {
+    "id": "function:auto_scripts/palindrome_checker.py:is_palindrome",
+    "kind": "Function",
+    "name": "is_palindrome",
+    "qualified_name": "is_palindrome",
+    "file_path": "auto_scripts/palindrome_checker.py",
+    "language": "python",
+    "start_line": 1,
+    "end_line": 3,
+    "signature": "def is_palindrome(s)",
+    "defines": [
+      "s"
+    ],
+    "keywords": [
+      "replace"
+    ],
+    "source_hash": "cff406b36f",
+    "stable_key": "auto_scripts/palindrome_checker.py::is_palindrome",
+    "has_source": true,
+    "commit_sha": "193b60bd97f999aae8a3702a8800dfa7a190d5d7",
+    "code_snippet": "1| def is_palindrome(s):\n2| s = s.lower().replace(' ', '')\n3| return s == s[::-1]",
+    "internals": {
+      "calls": [
+        "s.lower"
+      ]
+    },
+    "read_from_repo": true
+  },
+  {
+    "id": "function:auto_scripts/print_n_natural_numbers.go:main",
+    "kind": "Function",
+    "name": "main",
+    "qualified_name": "main",
+    "file_path": "auto_scripts/print_n_natural_numbers.go",
+    "language": "go",
+    "start_line": 5,
+    "end_line": 12,
+    "signature": "func main()",
+    "defines": [
+      "n"
+    ],
+    "labels": [
+      "Enter n:"
+    ],
+    "source_hash": "5085280a63",
+    "stable_key": "auto_scripts/print_n_natural_numbers.go::main",
+    "has_source": true,
+    "commit_sha": "193b60bd97f999aae8a3702a8800dfa7a190d5d7",
+    "code_snippet": "5| func main() {\n6| var n int\n7| fmt.Print(\"Enter n: \")\n8| fmt.Scan(&n)\n9| for i := 1; i <= n; i++ {\n...\n11| }\n12| }",
+    "internals": {
+      "calls": [
+        "fmt.Print",
+        "fmt.Scan",
+        "fmt.Println"
+      ]
+    },
+    "read_from_repo": true
+  },
+  {
+    "id": "function:auto_scripts/swap.go:main",
+    "kind": "Function",
+    "name": "main",
+    "qualified_name": "main",
+    "file_path": "auto_scripts/swap.go",
+    "language": "go",
+    "start_line": 5,
+    "end_line": 14,
+    "signature": "func main()",
+    "defines": [
+      "a",
+      "b"
+    ],
+    "labels": [
+      "Before swap:",
+      "After swap:"
+    ],
+    "source_hash": "59ef105c1e",
+    "stable_key": "auto_scripts/swap.go::main",
+    "has_source": true,
+    "commit_sha": "193b60bd97f999aae8a3702a8800dfa7a190d5d7",
+    "code_snippet": "5| func main() {\n6| a := 99\n7| b := 44\n8| fmt.Println(\"Before swap:\", \"a =\", a, \"b =\", b)\n9* Swap using a temporary variable\n10| temp := a\n11| a = b\n12| b = temp\n13| fmt.Println(\"After swap:\", \"a =\", a, \"b =\", b)\n14| }",
+    "internals": {
+      "calls": [
+        "fmt.Println"
+      ]
+    },
+    "read_from_repo": true
+  }
+]
